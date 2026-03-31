@@ -127,6 +127,28 @@
 
 ---
 
-*Research compiled: 2026-03-31 05:30 IST*
+## KARAN AUJLA → JASKIRAT PARALLELS (from latest research)
+
+### Structural Mirrors:
+| Karan Aujla | Jaskirat Singh Rangi |
+|---|---|
+| Father died at 9 (bike accident) | Son Zayan — left behind, roughly same age when Jaskirat left |
+| Mother died at 14 (cancer) | Mother — alive but invisible to her, 10 kadam door |
+| Raised by sisters + uncle | Raised by Lyari — Uzair, Baba Ladla, the street |
+| Immigrated to Canada at 17 | "Immigrated" to Pakistan at 20-25 (undercover) |
+| Writes for OTHERS before himself | Serves INDIA before himself |
+| "Geeta Di Machine" — writes to survive | "Kaam ki machine" — works to survive undercover |
+| P-Pop Culture = naming his own genre | Jaskirat = naming his own identity (not spy, not gangster) |
+| 10-12 hours/day in the studio | 24/7 in character, no breaks, no rest |
+
+### The Songwriting Parallel:
+Karan started writing songs for Jassi Gill at age 16-17. He gave his words to someone else before he ever used them himself. Jaskirat gave his LIFE to RAW before he ever lived for himself. Both sacrificed identity for the mission.
+
+### The "P-Pop Culture" Lesson:
+Karan's album is split into two discs — romance (what people see) and flex/street (what's underneath). Jaskirat's life has the same split — the surface (gangster, money, violence) and the hidden (longing, guilt, love for his village).
+
+---
+
+*Research compiled: 2026-03-31 06:03 IST*
 *Purpose: Build deep real-world character for Jaskirat's songwriting*
 *All events from Wikipedia + Dhurandhar movie plot*
