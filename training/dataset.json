@@ -1,0 +1,491 @@
+{
+  "meta": {
+    "created": "2026-03-31",
+    "source": "Karan Aujla discography",
+    "purpose": "Jaskirat songwriting training — learn from Karan Aujla's techniques",
+    "totalSongsAnalyzed": 30,
+    "cyclesCompleted": 3
+  },
+  "techniques": {
+    "objectEmotion": "Pick an object and let it carry the emotion instead of naming the feeling directly",
+    "extendedMetaphor": "Build the entire song around one sustained metaphor",
+    "listIdentity": "Build a portrait through lists — locations, brands, occupations",
+    "familyCast": "Use family members (mother, father, sister-in-law) as characters in the love story",
+    "reversalWisdom": "Flip common sayings — 'the rich aren't happy, those without slippers are'",
+    "thirdPersonSelf": "Refer to yourself by name, as a brand or force, not a person",
+    "dareStructure": "Never boast — dare others to try you. 'Karke taan dekhan'",
+    "delayConfession": "The most painful love is 'not yet,' not 'no'",
+    "agreementShield": "When they insult you, agree. 'Haan haige aa'",
+    "specificDetail": "One real detail (mole on neck, father's iron chain) beats a thousand adjectives",
+    "fatherObject": "Never describe father by personality — describe what he held or his job",
+    "motherSacred": "Mother is the emotional center — every love song secretly about her",
+    "auctionCourtship": "Frame courtship as bidding, not confessing",
+    "familyConfession": "Tell your mother about love, not the girl",
+    "defineByDenial": "Say what you're NOT; the listener fills in what you ARE",
+    "jobCensus": "State parents' occupations plainly, no shame, no inflation",
+    "seatPromise": "Give a specific placement (courtside, front row) not a vague promise",
+    "critiqueGrief": "Social criticism that secretly reveals personal grief",
+    "interrogationStructure": "Build the entire song as questions — never accuse directly, ask what you already know",
+    "codeSwitchPower": "Switch languages for function: Punjabi for raw emotion, Hindi for punchlines, English for anthem hooks",
+    "cardMetaphor": "Use card game imagery — I am the deck, you were one card — to reframe power dynamics"
+  },
+  "songs": [
+    {
+      "title": "2 AM",
+      "slug": "2am",
+      "cycle": 1,
+      "primaryEmotion": "Frustration (romantic)",
+      "genre": "Late-night longing",
+      "techniques": [
+        "objectEmotion",
+        "specificDetail"
+      ],
+      "hookLine": "Raati 2 waje call kardae",
+      "keyObject": "Phone call at 2 AM"
+    },
+    {
+      "title": "48 Rhymes",
+      "slug": "48rhymes",
+      "cycle": 1,
+      "primaryEmotion": "Street pride",
+      "genre": "Confidence flex",
+      "techniques": [
+        "listIdentity",
+        "thirdPersonSelf"
+      ],
+      "hookLine": "48 rhymes",
+      "keyObject": "Rhyme count"
+    },
+    {
+      "title": "5-7",
+      "slug": "57",
+      "cycle": 1,
+      "primaryEmotion": "Pride (list-based)",
+      "genre": "Values checklist",
+      "techniques": [
+        "listIdentity",
+        "specificDetail"
+      ],
+      "hookLine": "5-7",
+      "keyObject": "Numbered checklist"
+    },
+    {
+      "title": "7.7 Magnitude",
+      "slug": "77magnitude",
+      "cycle": 1,
+      "primaryEmotion": "Brotherhood pride",
+      "genre": "Rumor response",
+      "techniques": [
+        "extendedMetaphor",
+        "dareStructure"
+      ],
+      "hookLine": "7.7 magnitude",
+      "keyObject": "Earthquake scale"
+    },
+    {
+      "title": "80 Degrees",
+      "slug": "80degrees",
+      "cycle": 1,
+      "primaryEmotion": "Infatuation (physical)",
+      "genre": "Playful worship",
+      "techniques": [
+        "objectEmotion",
+        "specificDetail"
+      ],
+      "hookLine": "80 degrees",
+      "keyObject": "Temperature"
+    },
+    {
+      "title": "Addi Sunni",
+      "slug": "addisunni",
+      "cycle": 1,
+      "primaryEmotion": "Obsessive devotion",
+      "genre": "Unrequited chase",
+      "techniques": [
+        "extendedMetaphor",
+        "delayConfession"
+      ],
+      "hookLine": "Addi sunni",
+      "keyObject": "Repeated call"
+    },
+    {
+      "title": "Antidote",
+      "slug": "antidote",
+      "cycle": 1,
+      "primaryEmotion": "Sleepless longing",
+      "genre": "Love-as-sickness",
+      "techniques": [
+        "extendedMetaphor",
+        "objectEmotion"
+      ],
+      "hookLine": "Antidote",
+      "keyObject": "Medicine/cure"
+    },
+    {
+      "title": "Ask About Me",
+      "slug": "askaboutme",
+      "cycle": 1,
+      "primaryEmotion": "Controlled aggression",
+      "genre": "Street reputation",
+      "techniques": [
+        "dareStructure",
+        "thirdPersonSelf"
+      ],
+      "hookLine": "Ask about me",
+      "keyObject": "Reputation"
+    },
+    {
+      "title": "At Peace",
+      "slug": "atpeace",
+      "cycle": 1,
+      "primaryEmotion": "Spiritual calm",
+      "genre": "Luxury + surrender",
+      "techniques": [
+        "objectEmotion",
+        "reversalWisdom"
+      ],
+      "hookLine": "At peace",
+      "keyObject": "Peace/stillness"
+    },
+    {
+      "title": "Bar Bar",
+      "slug": "barbar",
+      "cycle": 1,
+      "primaryEmotion": "Irritation",
+      "genre": "Playful rejection",
+      "techniques": [
+        "specificDetail",
+        "familyCast"
+      ],
+      "hookLine": "Bar bar",
+      "keyObject": "Repeated approach"
+    },
+    {
+      "title": "Boli (Guns Up)",
+      "slug": "boligunsup",
+      "cycle": 2,
+      "primaryEmotion": "Aggressive confidence (courtship)",
+      "genre": "Party flex",
+      "techniques": [
+        "objectEmotion",
+        "extendedMetaphor",
+        "listIdentity"
+      ],
+      "hookLine": "Ni ready aa bandook meri boli paun nu",
+      "keyObject": "Bandook (gun) = voice/bid",
+      "newRule": "R11: The Auction House — frame courtship as a bid"
+    },
+    {
+      "title": "Boyfriend",
+      "slug": "boyfriend",
+      "cycle": 2,
+      "primaryEmotion": "Surrender (falling in love)",
+      "genre": "Romantic storytelling",
+      "techniques": [
+        "familyCast",
+        "motherSacred",
+        "specificDetail"
+      ],
+      "hookLine": "Ni maae dil lai gaya, dil lai gaya, dil lai gaya koi",
+      "keyObject": "Dil (heart) taken by someone",
+      "newRule": "R12: Tell Maa, Not Her — confess love through family"
+    },
+    {
+      "title": "Chu Gon Do?",
+      "slug": "chugondo",
+      "cycle": 2,
+      "primaryEmotion": "Defiant pride",
+      "genre": "Street dare",
+      "techniques": [
+        "dareStructure",
+        "reversalWisdom",
+        "thirdPersonSelf"
+      ],
+      "hookLine": "Saale karke taan dekhan kude",
+      "keyObject": "The dare itself",
+      "newRule": "R13: The Dare, Not the Boast — say 'try me' not 'I'm powerful'"
+    },
+    {
+      "title": "Intro (BacTHAfucUP)",
+      "slug": "bacthafuupintro",
+      "cycle": 2,
+      "primaryEmotion": "Raw autobiography",
+      "genre": "Album intro",
+      "techniques": [
+        "fatherObject",
+        "listIdentity",
+        "objectEmotion"
+      ],
+      "hookLine": "Safar chal reha hai te safar jari rahuga",
+      "keyObject": "Lohi (iron chain) = father",
+      "newRule": "R14: The Father Object — describe what he HELD, not who he was"
+    },
+    {
+      "title": "Deal",
+      "slug": "deal",
+      "cycle": 2,
+      "primaryEmotion": "Guarded romance",
+      "genre": "Street-love hybrid",
+      "techniques": [
+        "delayConfession",
+        "extendedMetaphor",
+        "objectEmotion"
+      ],
+      "hookLine": "Ajje jatt vairiyan naal deal karda",
+      "keyObject": "Deal (transaction) = love he can't close",
+      "newRule": "R15: The Delay Confession — 'I can't love you yet' is the confession"
+    },
+    {
+      "title": "Facts",
+      "slug": "facts",
+      "cycle": 2,
+      "primaryEmotion": "Social criticism + filial grief",
+      "genre": "Philosophical rap",
+      "techniques": [
+        "reversalWisdom",
+        "critiqueGrief",
+        "motherSacred"
+      ],
+      "hookLine": "Aujla, ni Aujla sachchi dasaan fakkar ae",
+      "keyObject": "Photo (bebe da saaya — mother's shadow)",
+      "newRule": "R16: The Critique That's Actually Grief"
+    },
+    {
+      "title": "Daytona",
+      "slug": "daytona",
+      "cycle": 2,
+      "primaryEmotion": "Street loyalty, anti-fake",
+      "genre": "Diaspora anthem",
+      "techniques": [
+        "defineByDenial",
+        "thirdPersonSelf",
+        "listIdentity"
+      ],
+      "hookLine": "Iko rakhii jatt ne, pyaar lubbhe phone'an cho ni",
+      "keyObject": "Daytona watch (luxury) + neeli chhat (ambiguous: sky/jail)",
+      "newRule": "R17: Define by Denial — say what you're NOT"
+    },
+    {
+      "title": "Haan Haige Aa",
+      "slug": "haanhaigeaa",
+      "cycle": 2,
+      "primaryEmotion": "Defiant self-acceptance",
+      "genre": "Identity anthem",
+      "techniques": [
+        "agreementShield",
+        "fatherObject",
+        "thirdPersonSelf"
+      ],
+      "hookLine": "Loki kehnde vaili ae tu — haan haige aa",
+      "keyObject": "The agreement itself",
+      "newRule": "R18: The Agreement Shield — agree with insults"
+    },
+    {
+      "title": "Game Over",
+      "slug": "gameover",
+      "cycle": 2,
+      "primaryEmotion": "Dominance + romantic worship",
+      "genre": "Trap/pop",
+      "techniques": [
+        "specificDetail",
+        "extendedMetaphor"
+      ],
+      "hookLine": "Game over, when I pull up with my gang",
+      "keyObject": "Moles on neck (tilk) = beauty worship",
+      "newRule": "R19: Specific Body Part Worship — describe the MOLE, not 'beautiful'"
+    },
+    {
+      "title": "FORD (Loud AF)",
+      "slug": "fordloudaf",
+      "cycle": 2,
+      "primaryEmotion": "Rural pride",
+      "genre": "Truck anthem",
+      "techniques": [
+        "jobCensus",
+        "objectEmotion",
+        "listIdentity"
+      ],
+      "hookLine": "Dekh'lai ni vairi diyan hindan tod da / Mera lalkara te farrata Ford da",
+      "keyObject": "Ford truck = rural identity",
+      "newRule": "R20: Name Their Job — state parents' occupations with pride"
+    },
+    {
+      "title": "Alcohol 2",
+      "slug": "alcohol2",
+      "cycle": 3,
+      "primaryEmotion": "Grateful bitterness",
+      "genre": "Post-breakup celebration",
+      "techniques": [
+        "objectEmotion",
+        "reversalWisdom"
+      ],
+      "hookLine": "Biba mainu aa bachaya alcohol ne",
+      "keyObject": "Alcohol (as savior replacing the woman)",
+      "newRule": "R21: Praise the cure, reveal the disease"
+    },
+    {
+      "title": "Don't Like",
+      "slug": "dontlike",
+      "cycle": 3,
+      "primaryEmotion": "Dangerous identity",
+      "genre": "Identity warning",
+      "techniques": [
+        "defineByDenial",
+        "objectEmotion"
+      ],
+      "hookLine": "Tu ae red rose assi kande aan",
+      "keyObject": "Thorns vs rose",
+      "newRule": "R22: Warn through identity, not through threat"
+    },
+    {
+      "title": "Guilty",
+      "slug": "guilty",
+      "cycle": 3,
+      "primaryEmotion": "Suspicious jealousy",
+      "genre": "Interrogation ballad",
+      "techniques": [
+        "interrogationStructure",
+        "delayConfession"
+      ],
+      "hookLine": "Aao paas mein toh baitho, bolo kya baat hui",
+      "keyObject": "Questions (each one is an accusation)",
+      "newRule": "R23: Ask, don't accuse — questions cut deeper than statements"
+    },
+    {
+      "title": "Red Light",
+      "slug": "redlight",
+      "cycle": 3,
+      "primaryEmotion": "Political-criminal flex",
+      "genre": "VIP love proposal",
+      "techniques": [
+        "seatPromise",
+        "listIdentity",
+        "specificDetail"
+      ],
+      "hookLine": "Agge agge tu hoyengi, te pichhe red battiyan",
+      "keyObject": "Red beacon lights (VIP convoy)",
+      "newRule": "R24: The softest line after the hardest flex — emotional whiplash"
+    },
+    {
+      "title": "Sharab",
+      "slug": "sharab",
+      "cycle": 3,
+      "primaryEmotion": "Intoxicated worship",
+      "genre": "Nature-as-inferior worship",
+      "techniques": [
+        "extendedMetaphor",
+        "specificDetail",
+        "auctionCourtship"
+      ],
+      "hookLine": "Ankh ton sharab nasha daara mangdi",
+      "keyObject": "Eyes as alcohol — she IS the intoxication",
+      "newRule": "R25: Let nature compete with the person — peacock copies her walk"
+    },
+    {
+      "title": "Laut Aana",
+      "slug": "lautaana",
+      "cycle": 3,
+      "primaryEmotion": "Cold acceptance",
+      "genre": "Philosophical breakup (full Hindi)",
+      "techniques": [
+        "reversalWisdom",
+        "extendedMetaphor"
+      ],
+      "hookLine": "Tera laut aana bhi bura nahi, tera chhod jaana bhi achha tha",
+      "keyObject": "Playing card (taash ka patta)",
+      "newRule": "R26: Forgiveness is the coldest revenge"
+    },
+    {
+      "title": "Unity",
+      "slug": "unity",
+      "cycle": 3,
+      "primaryEmotion": "Brotherhood across all lines",
+      "genre": "Anti-caste anthem",
+      "techniques": [
+        "listIdentity",
+        "dareStructure",
+        "specificDetail"
+      ],
+      "hookLine": "Jatt de crew ch sare dharma de yaar ne",
+      "keyObject": "Dharma (religion/caste) — defined by what they DON'T check",
+      "newRule": "R27: Define crew by what you DON'T check"
+    },
+    {
+      "title": "Unreachable",
+      "slug": "unreachable",
+      "cycle": 3,
+      "primaryEmotion": "Self-aware arrogance",
+      "genre": "Lonely flex",
+      "techniques": [
+        "thirdPersonSelf",
+        "defineByDenial",
+        "specificDetail"
+      ],
+      "hookLine": "Meri inni k aukaat ae, ohna di aukaat wichon baahar goriye",
+      "keyObject": "Aukaat (status) — measured from outside",
+      "newRule": "R28: Third-person flex reveals first-person pain"
+    },
+    {
+      "title": "YKWIM",
+      "slug": "ykwim",
+      "cycle": 3,
+      "primaryEmotion": "Code-switching confidence",
+      "genre": "Cross-language street anthem",
+      "techniques": [
+        "codeSwitchPower",
+        "dareStructure",
+        "listIdentity"
+      ],
+      "hookLine": "Mitran da gangster scene, you know what I mean?",
+      "keyObject": "The question 'you know what I mean' — bridge between languages",
+      "newRule": "R29: Code-switch for function, not for show"
+    },
+    {
+      "title": "Mexico",
+      "slug": "mexico",
+      "cycle": 3,
+      "primaryEmotion": "Lifestyle overflow",
+      "genre": "Geographic flex",
+      "techniques": [
+        "listIdentity",
+        "specificDetail",
+        "dareStructure"
+      ],
+      "hookLine": "Vailpuna karaan vailiyan de town ch, party karan Mexico jaayi da",
+      "keyObject": "Mexico (freedom destination)",
+      "newRule": "R30: Anchor the wild with one line of restraint"
+    }
+  ],
+  "rules": {
+    "R01": "Ek feeling per song — kabhi poora kahani mat bata",
+    "R02": "Object = Emotion — chitta kurta > main bahut dukhi hoon",
+    "R03": "Questions > Statements — kiddan? > main nahi jaanta",
+    "R04": "Grammar tootta hai — street talk, not textbook",
+    "R05": "Casual delivery — jitna heavy topic, utna light bol",
+    "R06": "Hook pehle — hook yaad rahe toh song jaayega",
+    "R07": "English word ek, do — zyaada nahi",
+    "R08": "End karo, mat resolve karo — listener complete karega",
+    "R09": "Objects yaad rakho — ghaadi, chithi, kurta, sheesh",
+    "R10": "Dard = surface pe nahi, andar",
+    "R11": "The Auction House — frame courtship as a bid, not a confession",
+    "R12": "Tell Maa, Not Her — confess love through the family",
+    "R13": "The Dare, Not the Boast — say 'try me' not 'I'm powerful'",
+    "R14": "The Father Object — describe what he HELD, not who he was",
+    "R15": "The Delay Confession — 'I can't love you yet' is the confession",
+    "R16": "The Critique That's Actually Grief — social criticism secretly about mother",
+    "R17": "Define by Denial — say what you're NOT; listener fills in what you ARE",
+    "R18": "The Agreement Shield — agree with insults, agreement > denial",
+    "R19": "Specific Body Part Worship — describe the MOLE on her NECK",
+    "R20": "Name Their Job — state parents' occupations like a census",
+    "R21": "Praise the cure, reveal the disease — never name the pain, thank what got you through",
+    "R22": "Warn through identity, not through threat — 'I AM the thing that hurts'",
+    "R23": "Ask, don't accuse — a question the listener already knows the answer to is devastating",
+    "R24": "The softest line after the hardest flex — emotional whiplash reveals true motive",
+    "R25": "Let nature compete with the person — peacock copies her walk, crops ask for her color",
+    "R26": "Forgiveness is the coldest revenge — 'your leaving was good' > 'I hate you'",
+    "R27": "Define crew by what you DON'T check — negative definitions cut deeper",
+    "R28": "Third-person flex reveals first-person pain — 'my status is such' = loneliness",
+    "R29": "Code-switch for function not show — Punjabi=raw, Hindi=punchline, English=anthem",
+    "R30": "Anchor the wild with one line of restraint — 'we drink but don't cause trouble'"
+  }
+}
